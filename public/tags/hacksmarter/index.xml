@@ -6,7 +6,38 @@
     <description>Recent content in Hacksmarter on Cyber Blog-ul lui Novac</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ro-ro</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:51:28 +0000</lastBuildDate><atom:link href="https://novaclearnscyber.github.io/blog/tags/hacksmarter/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 14:26:02 +0000</lastBuildDate><atom:link href="https://novaclearnscyber.github.io/blog/tags/hacksmarter/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HackSmarted - Incognito Trave</title>
+      <link>https://novaclearnscyber.github.io/blog/posts/hacksmarted---incognito-trave/</link>
+      <pubDate>Thu, 03 Dec 2026 14:26:02 +0000</pubDate>
+      <guid>https://novaclearnscyber.github.io/blog/posts/hacksmarted---incognito-trave/</guid>
+      
+      <description>&lt;p&gt;link:https://www.hacksmarter.org/courses/10115bdd-ca15-49c4-b34c-670645fc55ab/take/incognito-travel&lt;/p&gt;
+&lt;p&gt;desc :&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt; Incognito Travel is rolling out a new authentication process for their flagship travel application. Before deploying to production, they have contracted Hack Smarter to rigorously test the new authentication flow. The target application leverages Amazon Cognito to handle its identity and access management.
+
+Can you take over the admin&amp;#39;s account?
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;we have a url for the initial access
+inspecting the url we see the following :
+&lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155305.png&#34; alt=&#34;&#34;&gt;
+
+we get a user email address already , cool
+&lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155439.png&#34; alt=&#34;&#34;&gt;
+
+&lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155543.png&#34; alt=&#34;&#34;&gt;
+
+we can see that &lt;a href=&#34;mailto:cory@hacksmarter.hsm&#34;&gt;cory@hacksmarter.hsm&lt;/a&gt; is a legit username , according to the error messages
+we can create an account by pressing &lt;code&gt;Request Access&lt;/code&gt;
+also very important when we create the account , dont forget the password
+&lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155735.png&#34; alt=&#34;&#34;&gt;
+
+we can see to tokens inside the Application tab.
+we can observe that the app uses AWS cognito , which is a aws sercive that handles users creating accounts ,log in , permissions and stuff like that.
+It is quite complex behind this but it is out of the lab scope , for know we have to know that it has two main parts:User Pools and Identity Pools.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>MartiniAD - hacksmarter</title>
       <link>https://novaclearnscyber.github.io/blog/posts/martiniad---hacksmarter/</link>
