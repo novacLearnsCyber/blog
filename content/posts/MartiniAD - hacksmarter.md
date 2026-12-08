@@ -7,8 +7,8 @@ tags:
   - cyberStuff
   - cyber
 title: MartiniAD - hacksmarter
-date: 2026-12-02T13:51:28.973Z
-lastmod: 2026-12-03T07:48:13.832Z
+date: 2026-12-07T10:44:15.867Z
+lastmod: 2026-12-07T10:44:15.867Z
 ---
 this is my first hacksmarter labs , thanks Tyler for this free event\
 first we have to setupt the vpn , follow the nest steps if u need to

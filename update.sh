@@ -8,10 +8,6 @@ echo "  ACTUALIZARE BLOG - SYNC OBSIDIAN + HUGO"
 echo "============================================"
 echo ""
 
-if [ -n "$(find content/posts -name '*.md' -size 0)" ]; then
-    echo "[EROARE] Există fișiere .md goale în content/posts! Nu public."
-    exit 1
-fi
 
 echo "[1/5] Verificăm modificările..."
 git status

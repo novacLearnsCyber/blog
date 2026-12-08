@@ -6,11 +6,53 @@
     <description>Recent content in Cyber on Cyber Blog-ul lui Novac</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ro-ro</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:26:02 +0000</lastBuildDate><atom:link href="https://novaclearnscyber.github.io/blog/tags/cyber/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 08 Dec 2026 09:23:08 +0000</lastBuildDate><atom:link href="https://novaclearnscyber.github.io/blog/tags/cyber/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HackSmarter New Hire</title>
+      <link>https://novaclearnscyber.github.io/blog/posts/hacksmarter-new-hire/</link>
+      <pubDate>Tue, 08 Dec 2026 09:23:08 +0000</pubDate>
+      <guid>https://novaclearnscyber.github.io/blog/posts/hacksmarter-new-hire/</guid>
+      
+      <description>&lt;p&gt;link:https://www.hacksmarter.org/courses/1b2c3202-4d4f-4d4d-98ec-f7dd9c873c52/take&lt;/p&gt;
+&lt;p&gt;start with a rustscan for enumeration&lt;/p&gt;
+&lt;p&gt;create a host file&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌──&lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;k㉿kali&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;-&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;~&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─ nxc smb 10.1.51.98 -u &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;&amp;#39;&lt;/span&gt; -p &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;&amp;#39;&lt;/span&gt; --generate-hosts-file hosts.txt
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;*&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; Windows Server &lt;span style=&#34;color:#ae81ff&#34;&gt;2022&lt;/span&gt; Build &lt;span style=&#34;color:#ae81ff&#34;&gt;20348&lt;/span&gt; x64 &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;name:WIN-0MTGMLVOBBO&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;domain:WIN-0MTGMLVOBBO&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;signing:False&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;SMBv1:None&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;-&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; WIN-0MTGMLVOBBO&lt;span style=&#34;color:#ae81ff&#34;&gt;\:&lt;/span&gt; STATUS_ACCESS_DENIED
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌──&lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;k㉿kali&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;-&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;~&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─ cat hosts.txt &lt;span style=&#34;color:#ae81ff&#34;&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌──&lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;k㉿kali&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;-&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;~&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─ cat hosts.txt
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;10.1.51.98     WIN-0MTGMLVOBBO.WIN-0MTGMLVOBBO WIN-0MTGMLVOBBO
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌──&lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;k㉿kali&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;-&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;~&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─ nxc smb 10.1.51.98 -u &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Guest&amp;#39;&lt;/span&gt; -p &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;&amp;#39;&lt;/span&gt; --shares
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;*&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; Windows Server &lt;span style=&#34;color:#ae81ff&#34;&gt;2022&lt;/span&gt; Build &lt;span style=&#34;color:#ae81ff&#34;&gt;20348&lt;/span&gt; x64 &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;name:WIN-0MTGMLVOBBO&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;domain:WIN-0MTGMLVOBBO&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;signing:False&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;SMBv1:None&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;+&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; WIN-0MTGMLVOBBO&lt;span style=&#34;color:#ae81ff&#34;&gt;\G&lt;/span&gt;uest:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;*&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; Enumerated shares
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  Share           Permissions     Remark
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  -----           -----------     ------
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  ADMIN$                          Remote Admin
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  C$                              Default share
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  HR              READ
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  IPC$            READ            Remote IPC
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;SMB         10.1.51.98      &lt;span style=&#34;color:#ae81ff&#34;&gt;445&lt;/span&gt;    WIN-0MTGMLVOBBO  IT
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌──&lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;k㉿kali&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;-&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;~&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;user enumeration&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>HackSmarted - Incognito Trave</title>
       <link>https://novaclearnscyber.github.io/blog/posts/hacksmarted---incognito-trave/</link>
-      <pubDate>Thu, 03 Dec 2026 14:26:02 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 10:44:15 +0000</pubDate>
       <guid>https://novaclearnscyber.github.io/blog/posts/hacksmarted---incognito-trave/</guid>
       
       <description>&lt;p&gt;link:https://www.hacksmarter.org/courses/10115bdd-ca15-49c4-b34c-670645fc55ab/take/incognito-travel&lt;/p&gt;
@@ -18,22 +60,76 @@
 &lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt; Incognito Travel is rolling out a new authentication process for their flagship travel application. Before deploying to production, they have contracted Hack Smarter to rigorously test the new authentication flow. The target application leverages Amazon Cognito to handle its identity and access management.
 
 Can you take over the admin&amp;#39;s account?
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;we have a url for the initial access
-inspecting the url we see the following :
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;we have a url for the initial access&lt;br&gt;
+inspecting the url we see the following :&lt;br&gt;
 &lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155305.png&#34; alt=&#34;&#34;&gt;
-
-we get a user email address already , cool
+&lt;br&gt;
+we get a user email address already , cool&lt;br&gt;
 &lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155439.png&#34; alt=&#34;&#34;&gt;
-
+&lt;br&gt;
 &lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155543.png&#34; alt=&#34;&#34;&gt;
-
-we can see that &lt;a href=&#34;mailto:cory@hacksmarter.hsm&#34;&gt;cory@hacksmarter.hsm&lt;/a&gt; is a legit username , according to the error messages
-we can create an account by pressing &lt;code&gt;Request Access&lt;/code&gt;
-also very important when we create the account , dont forget the password
+&lt;br&gt;
+we can see that &lt;a href=&#34;mailto:cory@hacksmarter.hsm&#34;&gt;cory@hacksmarter.hsm&lt;/a&gt; is a legit username , according to the error messages&lt;br&gt;
+we can create an account by pressing &lt;code&gt;Request Access&lt;/code&gt;&lt;br&gt;
+also very important when we create the account , dont forget the password&lt;br&gt;
 &lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155735.png&#34; alt=&#34;&#34;&gt;
+&lt;br&gt;
+we can see to tokens inside the Application tab.&lt;br&gt;
+we can observe that the app uses AWS cognito , which is a aws sercive that handles users creating accounts ,log in , permissions and stuff like that.&lt;br&gt;
+It is quite complex behind this but it is out of the lab scope , for know we have to know that it has two main parts:User Pools and Identity Pools.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>MartiniAD - hacksmarter</title>
+      <link>https://novaclearnscyber.github.io/blog/posts/martiniad---hacksmarter/</link>
+      <pubDate>Mon, 07 Dec 2026 10:44:15 +0000</pubDate>
+      <guid>https://novaclearnscyber.github.io/blog/posts/martiniad---hacksmarter/</guid>
+      
+      <description>&lt;p&gt;this is my first hacksmarter labs , thanks Tyler for this free event&lt;br&gt;
+first we have to setupt the vpn , follow the nest steps if u need to&lt;/p&gt;
+&lt;p&gt;link : &lt;a href=&#34;https://www.hacksmarter.org/courses/8da0b008-7692-4c3f-a861-b7a02a536e7b/take&#34;&gt;https://www.hacksmarter.org/courses/8da0b008-7692-4c3f-a861-b7a02a536e7b/take&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;after u download the ovpn file from the challenge link, go the location wher u download it in terminal, and run &lt;code&gt;sudo openvpn &amp;lt;your-file&amp;gt;&lt;/code&gt;&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌──&lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;k㉿kali&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;-&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;~&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─ cd Downloads
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌──&lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;k㉿kali&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt;-&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;~/Downloads&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─ sudo openvpn challenge_lab_martin.ovpn
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;sudo&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; password &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; k:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;2026-12-02 15:51:04 DEPRECATED OPTION: --persist-key option ignored. Keys are now always persisted across restarts.
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;2026-12-02 15:51:04 OpenVPN 2.7.3 x86_64-pc-linux-gnu &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;SSL &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;OpenSSL&lt;span style=&#34;color:#f92672&#34;&gt;)]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;LZO&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;LZ4&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;EPOLL&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;PKCS11&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;MH/PKTINFO&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;AEAD&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;DCO&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;2026-12-02 15:51:04 library versions: OpenSSL 3.6.2 &lt;span style=&#34;color:#ae81ff&#34;&gt;7&lt;/span&gt; Apr 2026, LZO 2.10
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;if u set all correctly, u should see a tuun 0 address when u ifconfig:&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>HackSmarte - Incognito Trave</title>
+      <link>https://novaclearnscyber.github.io/blog/posts/hacksmarte---incognito-trave/</link>
+      <pubDate>Thu, 03 Dec 2026 13:51:27 +0000</pubDate>
+      <guid>https://novaclearnscyber.github.io/blog/posts/hacksmarte---incognito-trave/</guid>
+      
+      <description>&lt;p&gt;link:https://www.hacksmarter.org/courses/10115bdd-ca15-49c4-b34c-670645fc55ab/take/incognito-travel&lt;/p&gt;
+&lt;p&gt;desc :&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt; Incognito Travel is rolling out a new authentication process for their flagship travel application. Before deploying to production, they have contracted Hack Smarter to rigorously test the new authentication flow. The target application leverages Amazon Cognito to handle its identity and access management.
 
-we can see to tokens inside the Application tab.
-we can observe that the app uses AWS cognito , which is a aws sercive that handles users creating accounts ,log in , permissions and stuff like that.
+Can you take over the admin&amp;#39;s account?
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;we have a url for the initial access&lt;br&gt;
+inspecting the url we see the following :&lt;br&gt;
+&lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155305.png&#34; alt=&#34;&#34;&gt;
+&lt;br&gt;
+we get a user email address already , cool&lt;br&gt;
+&lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155439.png&#34; alt=&#34;&#34;&gt;
+&lt;br&gt;
+&lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155543.png&#34; alt=&#34;&#34;&gt;
+&lt;br&gt;
+we can see that &lt;a href=&#34;mailto:cory@hacksmarter.hsm&#34;&gt;cory@hacksmarter.hsm&lt;/a&gt; is a legit username , according to the error messages&lt;br&gt;
+we can create an account by pressing &lt;code&gt;Request Access&lt;/code&gt;&lt;br&gt;
+also very important when we create the account , dont forget the password&lt;br&gt;
+&lt;img src=&#34;https://novaclearnscyber.github.io/blog/images/blog-ul-meu/static/Pasted%20image%2020261203155735.png&#34; alt=&#34;&#34;&gt;
+&lt;br&gt;
+we can see to tokens inside the Application tab.&lt;br&gt;
+we can observe that the app uses AWS cognito , which is a aws sercive that handles users creating accounts ,log in , permissions and stuff like that.&lt;br&gt;
 It is quite complex behind this but it is out of the lab scope , for know we have to know that it has two main parts:User Pools and Identity Pools.&lt;/p&gt;</description>
       
     </item>
@@ -107,10 +203,10 @@ the payload we will use :&lt;/p&gt;</description>
     </item>
     
     <item>
-      <title>MartiniAD - hacksmarter</title>
-      <link>https://novaclearnscyber.github.io/blog/posts/martiniad---hacksmarter/</link>
+      <title>Hacksmarter - MartiniAD</title>
+      <link>https://novaclearnscyber.github.io/blog/posts/hacksmarter---martiniad/</link>
       <pubDate>Wed, 02 Dec 2026 13:51:28 +0000</pubDate>
-      <guid>https://novaclearnscyber.github.io/blog/posts/martiniad---hacksmarter/</guid>
+      <guid>https://novaclearnscyber.github.io/blog/posts/hacksmarter---martiniad/</guid>
       
       <description>&lt;p&gt;this is my first hacksmarter labs , thanks Tyler for this free event&lt;br&gt;
 first we have to setupt the vpn , follow the nest steps if u need to&lt;/p&gt;

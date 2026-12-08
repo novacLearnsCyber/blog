@@ -15,7 +15,7 @@ subiect:
 dificultate: 1
 amuca: false
 link:
-lastmod: 2026-12-03T07:51:41.695Z
+lastmod: 2026-12-08T12:36:36.059Z
 ---
 [link](https://dreamhack.io/wargame/challenges/268)\
 desc :\

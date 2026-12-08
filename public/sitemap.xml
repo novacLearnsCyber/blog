@@ -2,31 +2,67 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://novaclearnscyber.github.io/blog/tags/cyber/</loc>
-    <lastmod>2026-12-03T14:26:02+00:00</lastmod>
-  </url><url>
     <loc>https://novaclearnscyber.github.io/blog/</loc>
-    <lastmod>2026-12-03T14:26:02+00:00</lastmod>
+    <lastmod>2026-12-08T12:29:45+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/tags/cyberstuff/</loc>
-    <lastmod>2026-12-03T14:26:02+00:00</lastmod>
-  </url><url>
-    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarted---incognito-trave/</loc>
-    <lastmod>2026-12-03T14:26:02+00:00</lastmod>
+    <lastmod>2026-12-08T12:29:45+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/tags/hacksmarter/</loc>
-    <lastmod>2026-12-03T14:26:02+00:00</lastmod>
+    <lastmod>2026-12-08T12:29:45+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarter-wellcome/</loc>
+    <lastmod>2026-12-08T10:53:22+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/tags/journal/</loc>
-    <lastmod>2026-12-03T14:26:02+00:00</lastmod>
+    <lastmod>2026-12-08T12:29:45+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/tags/note/</loc>
-    <lastmod>2026-12-03T14:26:02+00:00</lastmod>
+    <lastmod>2026-12-08T12:29:45+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/posts/</loc>
-    <lastmod>2026-12-03T14:26:02+00:00</lastmod>
+    <lastmod>2026-12-08T12:29:45+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/tags/</loc>
+    <lastmod>2026-12-08T12:29:45+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarter-welcome/</loc>
+    <lastmod>2026-12-08T12:29:45+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/tags/cyber/</loc>
+    <lastmod>2026-12-08T10:42:50+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarter-new-hire/</loc>
+    <lastmod>2026-12-08T10:42:50+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/c2---research/</loc>
+    <lastmod>2026-12-08T09:20:40+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/tags/dreamhack/</loc>
+    <lastmod>2026-12-08T09:20:31+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/dreamhack--phpreg/</loc>
+    <lastmod>2026-12-08T09:20:31+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/dreamhack--image-storage/</loc>
+    <lastmod>2026-12-08T09:20:30+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/dreamhack--ex-reg-ex/</loc>
+    <lastmod>2026-12-08T09:20:25+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarted---incognito-trave/</loc>
+    <lastmod>2026-12-07T10:44:15+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/martiniad---hacksmarter/</loc>
+    <lastmod>2026-12-07T10:44:15+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarter---edge/</loc>
+    <lastmod>2026-12-07T10:18:02+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarter---hunter/</loc>
+    <lastmod>2026-12-04T14:14:21+00:00</lastmod>
+  </url><url>
+    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarte---incognito-trave/</loc>
     <lastmod>2026-12-03T14:26:02+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/tags/ad/</loc>
@@ -34,9 +70,6 @@
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarter---arasaka/</loc>
     <lastmod>2026-12-03T10:29:09+00:00</lastmod>
-  </url><url>
-    <loc>https://novaclearnscyber.github.io/blog/tags/dreamhack/</loc>
-    <lastmod>2026-12-03T07:51:41+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/tags/webhook/</loc>
     <lastmod>2026-12-03T07:51:41+00:00</lastmod>
@@ -47,7 +80,7 @@
     <loc>https://novaclearnscyber.github.io/blog/posts/xss-2/</loc>
     <lastmod>2026-12-03T07:51:41+00:00</lastmod>
   </url><url>
-    <loc>https://novaclearnscyber.github.io/blog/posts/martiniad---hacksmarter/</loc>
+    <loc>https://novaclearnscyber.github.io/blog/posts/hacksmarter---martiniad/</loc>
     <lastmod>2026-12-03T07:48:13+00:00</lastmod>
   </url><url>
     <loc>https://novaclearnscyber.github.io/blog/posts/loocking-glass/</loc>
